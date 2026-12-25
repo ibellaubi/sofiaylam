@@ -171,3 +171,5 @@
  .author{grid-template-columns:1fr;padding:56px 0}.author-photo{max-width:260px;margin:0 auto}
  .final-box{grid-template-columns:1fr;padding:26px 20px;gap:22px}
 }
+
+.h-covers picture:nth-child(5){left:22%;top:20%;transform:rotate(0deg) scale(1.02);z-index:6}
